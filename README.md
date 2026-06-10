@@ -2,6 +2,8 @@
 
 Standalone UCP merchant Cloudflare Worker for vending machines.
 
+📖 **Full API reference: [API.md](API.md)**
+
 **Two modes:**
 - **Mock** (default) — simulates dispense timing in-process, no hardware needed.
 - **Hardware bridge** — set `HARDWARE_GATEWAY_URL` to proxy `/complete` to a real WM800 UCP adapter.
